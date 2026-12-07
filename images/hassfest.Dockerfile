@@ -1,1 +1,1 @@
-FROM ghcr.io/home-assistant/hassfest:2026.11.1@sha256:da6522993280166fe072704989a2b4c33e639e8ceb69c8ab6ad7ec5045c1a1e3
+FROM ghcr.io/home-assistant/hassfest:2026.12.0@sha256:fde7847abc1fcbd73ca89b69b11b2d0335111fd001d6e5c03770d4a098ebd761
